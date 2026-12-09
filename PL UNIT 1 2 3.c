@@ -22,6 +22,18 @@ printf("Salary = %.2lf\n", salary);
 printf("Grade = %c\n", grade); 
  return 0; }
 
+OUTPUT 
+Enter age: 18
+Enter height: 5.30
+Enter salary: 25000
+Enter grade: A
+
+--- Details ---
+Age = 18
+Height = 5.30
+Salary = 25000.00
+Grade = A
+
 
 2. Program to Calculate the Area of a Circle 
 #include <stdio.h> 
@@ -34,6 +46,10 @@ int main()
     printf("Area of circle = %.2f\n", area); 
     return 0; }
 
+OUTPUT
+Enter radius of circle: 5
+Area of circle = 78.54
+
     3. Program to Calculate the Average of Three Numbers 
     #include <stdio.h> 
     int main() 
@@ -43,6 +59,10 @@ int main()
     average = (a + b + c) / 3; 
     printf("Average = %.2f\n", average); 
     return 0; } 
+
+OUTPUT
+Enter three numbers: 10 20 30
+Average = 20.00
 
     UNIT 2
 
@@ -56,6 +76,11 @@ int main()
     printf("Result = %d\n", result); 
     return 0; } 
 
+OUTPUT
+Expression: a + b * c
+a = 10, b = 5, c = 2
+Result = 20
+
     2. Program to Check Whether a Number is Even or Odd 
     #include <stdio.h>  
     int main() 
@@ -67,6 +92,10 @@ int main()
      else     
      { printf("%d is an Odd number.\n", num);     }   
     return 0; } 
+
+OUTPUT
+Enter a number: 8
+8 is Even
 
     3. Program to Determine Whether a Number is Positive, Negative, or Zero 
     #include <stdio.h>  
@@ -82,6 +111,9 @@ int main()
           {printf("The number is Zero.\n");  }      
           return 0; }
 
+OUTPUT
+Enter a number: 7
+7 is Odd
 
 UNIT 3
 1. Write a C program to accept elements of integer, float, and character arrays from the user and display the value and corresponding memory address of each array element. 
@@ -110,6 +142,38 @@ int main()
     { printf("Value = %c, Address = %p\n", charArray[i], (void *)&charArray[i]); } 
     return 0; } 
 
+OUTPUT
+Enter 3 integer elements:
+10
+20
+30
+
+Enter 3 float elements:
+1.5
+2.5
+3.5
+
+Enter 3 character elements:
+A
+B
+C
+
+Integer Array:
+Value = 10, Address = 6422292
+Value = 20, Address = 6422296
+Value = 30, Address = 6422300
+
+Float Array:
+Value = 1.50, Address = 6422280
+Value = 2.50, Address = 6422284
+Value = 3.50, Address = 6422288
+
+Character Array:
+Value = A, Address = 6422277
+Value = B, Address = 6422278
+Value = C, Address = 6422279
+
+
     2. Write a C program to accept the elements of a one-dimensional array and calculate the sum of all its elements.
     #include <stdio.h> 
     int main() 
@@ -124,6 +188,17 @@ int main()
         sum = sum + arr[i]; 
         printf("Sum of array elements = %d\n", sum); 
         return 0; } 
+
+OUTPUT
+Enter the number of elements: 5
+Enter 5 elements:
+10
+20
+30
+40
+50
+
+Sum of array elements = 150
 
 3. Write a C program to read two matrices of the same order, perform matrix addition, and display the resultant matrix using a two-dimensional array.
  #include <stdio.h> 
@@ -163,4 +238,20 @@ int main()
     printf("%d\t", sum[i][j]); }
     
      printf("\n"); } 
-     return 0; } 
+     return 0; }
+
+OUTPUT
+Enter number of rows: 2
+Enter number of columns: 2
+
+Enter elements of first matrix:
+1 2
+3 4
+
+Enter elements of second matrix:
+5 6
+7 8
+
+Resultant Matrix after Addition:
+6    8
+10   12 
